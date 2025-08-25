@@ -1,0 +1,104 @@
+a[data-sx-check-external][href]:not(:where(
+
+    /* esclude link con solo hash */
+    [href^="#"],
+    /* esclude link javascript */
+    [href^="javascript:" i],
+    /* esclude link relativi ma non doppio slash */
+    [href^="/"]:not([href^="//"]),
+    /* domini da escludere */
+    [href^=""],
+    [href*="//"])) svg {
+  display: inline;
+}
+
+
+
+/* Sfondo generale */
+body {
+  background: #1a120d !important;
+  /* rosso molto scuro per non affaticare la vista */
+  color: #f4f8f3 !important;
+}
+
+/* Barre, header, navbar */
+.header,
+.navbar,
+.menu,
+.topbar {
+  background: #393839 !important;
+}
+
+/* Pulsanti e accenti */
+.button,
+.subscribe,
+.btn,
+.cta,
+.login-link {
+  background: #999393 !important;
+  /* rosso fiammante */
+  color: #1b1616 !important;
+  border-color: #ff1a1a !important;
+  box-shadow: 0 2px 8px rgba(255, 26, 26, 0.15) !important;
+}
+
+/* Pulsanti hover */
+.button:hover,
+.btn:hover,
+.cta:hover,
+.login-link:hover,
+.subscribe:hover {
+  background: #0e0c0c !important;
+  /* rosso acceso al passaggio */
+  color: #1a0000 !important;
+  border-color: #262121 !important;
+}
+
+/* Link */
+a,
+a:link,
+a:visited {
+  color: #b6acac !important;
+
+}
+
+a:hover {
+  color: #c45757 !important;
+}
+
+/* Eventuali badge, indicatori, highlight */
+.badge,
+.highlight,
+.tag {
+  background: #fefefd !important;
+  color: #7c5f5f !important;
+}
+
+/* Bordo e separatori */
+hr,
+.divider,
+.separator {
+  border-color: #6b1f53 !important;
+}
+
+ #sx-footer-subscription {
+  display: none !important;
+}
+
+
+
+/* Nasconde il blocco newsletter nel footer */
+#sx-footer-subscription {
+  display: none !important;
+}
+
+/* Nasconde il link 'Sign up' */
+a[href="#/portal/"]:contains("Sign up") {
+  display: none !important;
+}
+
+/* Fallback se :contains non è supportato */
+a[href="#/portal/"] {
+  display: none !important;
+}
+
